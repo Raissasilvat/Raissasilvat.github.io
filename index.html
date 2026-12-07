@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raissa Silva | Portfólio de Dados</title>
+<meta name="description" content="Portfólio de Raissa Silva: projetos de dados com ETL, Azure Data Factory, SQL, Python e Power BI.">
+<style>
+  :root {
+    --bg: #f5f8fc;
+    --card: #ffffff;
+    --ink: #14213d;
+    --muted: #5b6b86;
+    --accent: #1f6feb;
+    --accent-soft: #e3eeff;
+    --line: #dbe4f0;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+
+  header.top {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(245, 248, 252, 0.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.top .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 56px;
+  }
+  header.top strong { font-size: 1rem; }
+  nav a { margin-left: 20px; font-size: .92rem; color: var(--muted); }
+  nav a:hover { color: var(--accent); text-decoration: none; }
+
+  .hero { padding: 72px 0 48px; }
+  .hero .tag {
+    display: inline-block; background: var(--accent-soft); color: var(--accent);
+    font-size: .85rem; font-weight: 600; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 16px;
+  }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 12px; }
+  .hero p.lead { font-size: 1.15rem; color: var(--muted); max-width: 640px; margin: 0 0 24px; }
+  .btns a {
+    display: inline-block; padding: 10px 20px; border-radius: 8px;
+    font-weight: 600; margin: 0 10px 10px 0;
+  }
+  .btn-main { background: var(--accent); color: #fff; }
+  .btn-main:hover { background: #1658bf; text-decoration: none; }
+  .btn-alt { border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .btn-alt:hover { border-color: var(--accent); text-decoration: none; }
+
+  section { padding: 40px 0; }
+  section h2 { font-size: 1.5rem; margin: 0 0 8px; }
+  section .sub { color: var(--muted); margin: 0 0 24px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 22px; display: flex; flex-direction: column;
+  }
+  .card.featured { border-color: var(--accent); box-shadow: 0 4px 18px rgba(31,111,235,.12); }
+  .card h3 { margin: 0 0 6px; font-size: 1.1rem; }
+  .card p { margin: 0 0 14px; color: var(--muted); font-size: .95rem; flex: 1; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .chip {
+    background: var(--accent-soft); color: #174ea6; font-size: .78rem; font-weight: 600;
+    padding: 3px 10px; border-radius: 999px;
+  }
+  .card a.link { font-weight: 600; font-size: .92rem; }
+  .badge { font-size: .72rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
+
+  .about { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .about p { margin: 0 0 12px; }
+  .about p:last-child { margin: 0; }
+
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .skills div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+  .skills h4 { margin: 0 0 8px; font-size: .95rem; }
+  .skills .chips { margin: 0; }
+
+  footer { border-top: 1px solid var(--line); margin-top: 32px; padding: 28px 0 40px; color: var(--muted); font-size: .9rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; }
+
+  @media (max-width: 560px) { nav a { margin-left: 12px; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <strong>Raissa Silva</strong>
+    <nav>
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#skills">Skills</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="hero">
+      <span class="tag">Dados · SQL · ETL · Nuvem</span>
+      <h1>Construo pipelines de dados e transformo números em decisões.</h1>
+      <p class="lead">
+        Vinda de marketing e CRM, hoje estudo Banco de Dados e monto projetos de ETL, SQL e nuvem
+        para viver na prática o ciclo completo: da fonte ao insight.
+      </p>
+      <div class="btns">
+        <a class="btn-main" href="#projetos">Ver projetos</a>
+        <a class="btn-alt" href="https://github.com/Raissasilvat" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn-alt" href="COLE-AQUI-O-LINK-DO-SEU-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <p class="sub">Cada projeto tem um repositório com código, README e prints.</p>
+
+      <div class="grid">
+
+        <article class="card featured">
+          <div class="badge">Mais recente</div>
+          <h3>Olist: pipeline com Azure Data Factory</h3>
+          <p>
+            CSVs de e-commerce no Azure Blob Storage, carregados por pipelines do Data Factory
+            (ForEach + datasets parametrizados) em tabelas de staging no Azure SQL, com consultas
+            de negócio: receita mensal, atraso de entrega e frete por estado.
+          </p>
+          <div class="chips">
+            <span class="chip">Azure Data Factory</span>
+            <span class="chip">Azure Blob</span>
+            <span class="chip">Azure SQL</span>
+            <span class="chip">T-SQL</span>
+          </div>
+          <a class="link" href="https://github.com/Raissasilvat/olist-azure-data-factory" target="_blank" rel="noopener">Ver repositório →</a>
+        </article>
+
+        <article class="card">
+          <h3>Varejo ETL: segmentação RFM</h3>
+          <p>
+            Pipeline de ETL para segmentar clientes por RFM (recência, frequência e valor) com o
+            dataset UCI Online Retail, orquestrado com Airflow e visualizado no Power BI.
+          </p>
+          <div class="chips">
+            <span class="chip">Airflow</span>
+            <span class="chip">Docker</span>
+            <span class="chip">SQLite</span>
+            <span class="chip">Power BI</span>
+          </div>
+          <a class="link" href="https://github.com/Raissasilvat/varejo-etl" target="_blank" rel="noopener">Ver repositório →</a>
+        </article>
+
+        <article class="card">
+          <h3>Data Girls: ETL de crédito</h3>
+          <p>
+            Pipeline de dados de crédito (credit score) desenvolvido no bootcamp Data Girls,
+            com orquestração em Airflow, armazenamento em AWS S3 e dashboard em Power BI.
+          </p>
+          <div class="chips">
+            <span class="chip">Airflow</span>
+            <span class="chip">Docker</span>
+            <span class="chip">AWS S3</span>
+            <span class="chip">Power BI</span>
+          </div>
+          <a class="link" href="https://github.com/Raissasilvat/data-girls-finance-etl" target="_blank" rel="noopener">Ver repositório →</a>
+        </article>
+
+        <article class="card">
+          <h3>Transfer learning com TensorFlow</h3>
+          <p>
+            Projeto de aprendizado de máquina com transfer learning em Python e TensorFlow,
+            em notebook Jupyter.
+          </p>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">TensorFlow</span>
+            <span class="chip">Jupyter</span>
+          </div>
+          <a class="link" href="https://github.com/Raissasilvat/transfer-learning-python" target="_blank" rel="noopener">Ver repositório →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <div class="about">
+        <p>
+          Sou formada em Design, pós-graduada em Inteligência Artificial e Análise de Dados e
+          cursando Banco de Dados na Universidade São Francisco. Venho de marketing e CRM, onde
+          trabalhei com análise de campanhas, testes A/B e otimização de conversão.
+        </p>
+        <p>
+          Estou migrando para a área de dados e construo projetos práticos para consolidar o que
+          aprendo: pipelines de ETL, modelagem em SQL, serviços de nuvem e dashboards.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p class="sub">Ferramentas que já usei nos projetos acima.</p>
+      <div class="skills">
+        <div>
+          <h4>Dados e SQL</h4>
+          <div class="chips">
+            <span class="chip">SQL</span>
+            <span class="chip">T-SQL</span>
+            <span class="chip">SQLite</span>
+            <span class="chip">ETL</span>
+          </div>
+        </div>
+        <div>
+          <h4>Programação</h4>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">Jupyter</span>
+            <span class="chip">TensorFlow</span>
+          </div>
+        </div>
+        <div>
+          <h4>Nuvem e orquestração</h4>
+          <div class="chips">
+            <span class="chip">Azure Data Factory</span>
+            <span class="chip">Azure SQL</span>
+            <span class="chip">Azure Blob</span>
+            <span class="chip">AWS S3</span>
+            <span class="chip">Airflow</span>
+            <span class="chip">Docker</span>
+          </div>
+        </div>
+        <div>
+          <h4>Visualização</h4>
+          <div class="chips">
+            <span class="chip">Power BI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer id="contato">
+  <div class="wrap">
+    <span>© 2026 Raissa Silva</span>
+    <span>
+      <a href="https://github.com/Raissasilvat" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="COLE-AQUI-O-LINK-DO-SEU-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
